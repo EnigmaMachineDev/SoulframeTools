@@ -39,7 +39,7 @@ export default function About() {
 
         <h2 className="text-xl font-bold text-sf-bright tracking-wider pt-4">Created By</h2>
         <p>
-          Built by <strong className="text-sf-bright">EnigmaMachineDev</strong>. If you find these tools helpful, consider{' '}
+          Built by <strong className="text-sf-bright">Enigma Machine Studio</strong>. If you find these tools helpful, consider{' '}
           <a href="https://buymeacoffee.com/EnigmaMachineDev" target="_blank" rel="noopener noreferrer" className="text-sf-bright underline hover:text-sf-green transition-colors">buying me a coffee</a>.
         </p>
       </div>

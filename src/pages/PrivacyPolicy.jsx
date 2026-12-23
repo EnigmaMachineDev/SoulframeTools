@@ -204,7 +204,7 @@ export default function PrivacyPolicy() {
           <h2 className="text-xl font-bold text-sf-bright tracking-wider mb-3">Contact Us</h2>
           <p>
             If you have any questions or concerns about this Privacy Policy, please contact us at{' '}
-            <a href="mailto:enigmamachinedev@gmail.com" className="text-sf-bright underline hover:text-sf-green transition-colors">enigmamachinedev@gmail.com</a>{' '}
+            <a href="mailto:EnigmaMachineDev@proton.me" className="text-sf-bright underline hover:text-sf-green transition-colors">EnigmaMachineDev@proton.me</a>{' '}
             or visit our{' '}
             <Link to="/contact" className="text-sf-bright underline hover:text-sf-green transition-colors">Contact page</Link>.
           </p>

@@ -11,7 +11,7 @@ export default function Contact() {
         <div className="bg-sf-panel border border-sf-border rounded-xl p-6 space-y-4">
           <div>
             <h2 className="text-base font-bold text-sf-bright tracking-wider mb-1">Email</h2>
-            <a href="mailto:enigmamachinedev@gmail.com" className="text-sf-bright underline hover:text-sf-green transition-colors">enigmamachinedev@gmail.com</a>
+            <a href="mailto:EnigmaMachineDev@proton.me" className="text-sf-bright underline hover:text-sf-green transition-colors">EnigmaMachineDev@proton.me</a>
           </div>
           <div>
             <h2 className="text-base font-bold text-sf-bright tracking-wider mb-1">GitHub</h2>

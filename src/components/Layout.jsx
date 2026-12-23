@@ -113,7 +113,7 @@ export default function Layout() {
           </div>
           <p>Soulframe Tools &mdash; Data sourced from <a href="https://wiki.avakot.org" target="_blank" rel="noopener noreferrer" className="text-sf-bright hover:underline">wiki.avakot.org</a></p>
           <p className="mt-1">Soulframe is developed by Digital Extremes. This is a fan-made tool.</p>
-          <p className="mt-1">Built by <strong className="text-sf-bright">EnigmaMachineDev</strong></p>
+          <p className="mt-1">Built by <strong className="text-sf-bright">Enigma Machine Studio</strong></p>
         </div>
       </footer>
     </div>
